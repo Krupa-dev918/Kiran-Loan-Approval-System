@@ -1,0 +1,11 @@
+streamlit
+fastapi
+uvicorn[standard]
+pydantic
+anthropic
+langgraph
+langchain
+langchain-anthropic
+fastmcp
+httpx
+python-dotenv
